@@ -80,3 +80,7 @@ deps-bundle.tar.zst
 # Python
 venv
 *.pyc
+
+
+# RV
+fuzz-build/
